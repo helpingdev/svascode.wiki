@@ -6,9 +6,9 @@ With this approach, using CA Virtual Services from your Continuous Integration p
 
 # Projects description
 
-devtest-unit-test-java : Source code of java annotations and java API wrapped on CA Devtest Rest API to build and deploy virtual services
+* **devtest-unit-test-java** : Source code of java annotations and java API wrapped on CA Devtest Rest API to build and deploy virtual services
 
-lisabank-demo : Demo project using SV as Code annotation to deploy virtual services in junit test
+* **lisabank-demo** : Demo project using SV as Code annotation to deploy virtual services in junit test
 
 # Pre-requises
 
